@@ -2,7 +2,7 @@
   "name": "pixeldojo",
   "displayName": "PixelDojo",
   "version": "1.0.0",
-  "description": "Generate images, video, audio, ads and short films from Cursor and Grok Bot with PixelDojo's hosted MCP server and 145+ models. Sign in with your PixelDojo account; renders use your PixelDojo credits. Includes 11 workflow skills for ads, UGC, faceless video and film.",
+  "description": "Make AI images, videos, music, ads and short films from any AI assistant.",
   "author": {
     "name": "PixelDojo",
     "email": "support@pixeldojo.ai"
@@ -11,5 +11,5 @@
   "repository": "https://github.com/blovett80/pixeldojo-plugin",
   "license": "MIT",
   "logo": "assets/logo.png",
-  "keywords": ["image-generation", "video-generation", "ai-video", "ads", "ugc", "faceless-video", "mcp", "pixeldojo"]
+  "keywords": ["image-generation", "video-generation", "ai-video", "ads", "ugc", "short-films", "mcp", "pixeldojo"]
 }
